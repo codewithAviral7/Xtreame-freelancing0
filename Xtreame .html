@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodeWithAviral | Websites for small businesses</title>
+<meta name="description" content="Fast, mobile-friendly websites for shops, cafes, salons and online brands. Live in days, with WhatsApp orders.">
+<meta property="og:title" content="Websites for small businesses">
+<meta property="og:description" content="Get your business online in days. Free demo page.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0F1B33;--paper:#F3F6FB;--teal:#0E9F8E;--sun:#FFC93C;--white:#fff;--muted:#53607A;--line:#D8DFEC;--head:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"Figtree","Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.55;padding-bottom:84px}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--head);line-height:1.08}
+.hero{padding:34px 0 52px}
+.brand{font-family:var(--head);font-weight:800;font-size:1.15rem;display:flex;align-items:center;gap:8px}
+.brand i{width:14px;height:14px;background:var(--sun);border-radius:4px;border:2px solid var(--ink)}
+.hero h1{font-size:clamp(2.6rem,11vw,4.4rem);font-weight:800;letter-spacing:-.02em;margin-top:34px;max-width:12ch}
+.lead{margin-top:16px;font-size:1.15rem;color:var(--muted);max-width:34ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:600;font-size:1rem;text-decoration:none;background:var(--ink);color:var(--white);border:2px solid var(--ink);cursor:pointer;font-family:var(--body)}
+.btn.sun{background:var(--sun);color:var(--ink)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.browser{margin-top:38px;background:var(--white);border:2px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);overflow:hidden;max-width:420px}
+.browser .top{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:2px solid var(--ink);background:var(--sun)}
+.browser .top b{width:10px;height:10px;border-radius:50%;background:var(--ink)}
+.browser .top span{margin-left:8px;flex:1;background:var(--white);border-radius:6px;padding:3px 10px;font-size:.8rem;border:1.5px solid var(--ink)}
+.browser .bd{padding:16px;display:grid;gap:10px}
+.sk{height:12px;border-radius:6px;background:var(--line)}
+.sk.big{height:34px;width:70%;background:var(--ink)}.sk.b2{height:30px;width:38%;background:var(--teal)}.sk.w6{width:60%}.sk.w8{width:85%}
+.blocks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.blocks div{height:54px;border-radius:8px;background:var(--line)}
+section{padding:46px 0 0}
+h2{font-size:2rem;font-weight:800;margin-bottom:6px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin-bottom:20px;max-width:46ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips>span{background:var(--white);border:1.5px solid var(--teal);color:#07685C;border-radius:999px;padding:8px 15px;font-weight:500}
+.group{margin-bottom:14px}.group h3{font-size:1.05rem;margin-bottom:8px}
+.feat{display:grid;gap:12px}
+.feat>div{background:var(--white);border:1.5px solid var(--line);border-radius:14px;padding:16px}
+.feat h3{font-size:1.15rem;margin-bottom:3px}.feat p{color:var(--muted);font-size:.97rem}
+.plans{display:grid;gap:14px}
+.plan{background:var(--white);border:2px solid var(--ink);border-radius:16px;padding:20px}
+.plan.best{background:var(--sun)}
+.plan h3{font-size:1.4rem}
+.price{font-family:var(--head);font-weight:800;font-size:2.1rem;margin:6px 0 2px}
+.price small{font-family:var(--body);font-weight:500;font-size:.9rem;color:var(--muted)}
+.plan.best .price small{color:var(--ink)}
+.plan ul{list-style:none;margin:12px 0 10px}
+.plan li{padding:6px 0 6px 26px;position:relative;border-bottom:1px solid rgba(15,27,51,.12)}
+.plan li:last-child{border-bottom:0}
+.plan li::before{content:"";position:absolute;left:2px;top:12px;width:12px;height:7px;border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg)}
+.plan .btn{width:100%;text-align:center;margin-top:8px}
+.steps{counter-reset:s;display:grid;gap:12px}
+.steps>div{background:var(--white);border:1.5px solid var(--line);border-radius:14px;padding:16px 16px 16px 62px;position:relative}
+.steps>div::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--white);font-family:var(--head);font-weight:800;display:flex;align-items:center;justify-content:center}
+.steps h3{font-size:1.1rem}.steps p{color:var(--muted);font-size:.95rem}
+.work{display:grid;gap:14px}
+.card{background:var(--white);border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+.shot{height:130px;background:linear-gradient(135deg,var(--ink),#2A3F7A);display:flex;align-items:end;padding:12px;color:var(--white);font-family:var(--head);font-weight:800;font-size:1.5rem;overflow:hidden}
+.shot img{width:calc(100% + 24px);height:calc(100% + 24px);object-fit:cover;margin:-12px;display:block}
+.info{padding:14px 16px}.info p{color:var(--muted);font-size:.95rem;margin:3px 0 10px}
+.card.empty{border-style:dashed;background:transparent}
+.card.empty .shot{background:repeating-linear-gradient(45deg,var(--line) 0 10px,transparent 10px 20px);color:var(--muted)}
+.cf{background:var(--white);border:2px solid var(--ink);border-radius:16px;padding:20px;display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);width:100%}
+textarea{min-height:92px;resize:vertical}
+.hint{font-size:.9rem;color:var(--muted);min-height:1.2em}
+footer{padding:36px 0 12px;color:var(--muted);font-size:.9rem;text-align:center}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);padding:12px 16px;display:flex;gap:10px;justify-content:center;z-index:5}
+.bar .btn{padding:12px 18px;flex:1;max-width:260px;text-align:center}
+.bar .btn.line{color:var(--white);border-color:#5C6B8F}
+/* admin */
+.x,.addb,.x2{display:none}
+.adm .x,.adm .addb,.adm .x2{display:inline-block}
+.x{margin-left:6px;border:0;background:#FDE2E2;color:#B42318;border-radius:6px;width:24px;height:24px;cursor:pointer;font-size:1rem;line-height:1}
+.addb,.x2{border:1.5px dashed var(--teal);background:transparent;color:#07685C;border-radius:8px;padding:6px 10px;font:600 .85rem var(--body);cursor:pointer;margin:6px 6px 0 0;display:none}
+.adm .addb,.adm .x2{display:inline-block}
+.ctl{margin-top:8px}
+.adm [contenteditable]{outline:1.5px dashed var(--teal);outline-offset:2px;min-width:2ch}
+.adm [contenteditable]:empty::before{content:"(empty)";color:var(--muted)}
+#abar{display:none;position:sticky;top:0;z-index:20;background:var(--teal);color:#fff;padding:8px 12px;gap:8px;flex-wrap:wrap;align-items:center;font-weight:600}
+.adm #abar{display:flex}
+#abar button{background:#fff;color:var(--ink);border:0;border-radius:8px;padding:7px 11px;font:600 .85rem var(--body);cursor:pointer}
+#abar .pub{background:var(--sun)}#dirty{font-size:.85rem;font-weight:600}
+#modal{position:fixed;inset:0;background:rgba(15,27,51,.6);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+#modal[hidden],#toast[hidden]{display:none}
+#mbox{background:#fff;border-radius:16px;padding:22px;width:100%;max-width:420px;max-height:90vh;overflow:auto;display:grid;gap:12px}
+#mbox .fm{display:grid;gap:12px}
+#toast{position:fixed;left:16px;right:16px;bottom:90px;max-width:420px;margin:auto;background:var(--ink);color:#fff;padding:12px 16px;border-radius:12px;z-index:60}
+@media (min-width:680px){.plans{grid-template-columns:repeat(3,1fr)}.work,.feat{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="abar"><span>Edit mode</span><button data-a="pin">Change PIN</button><button data-a="settings">Settings</button><span id="dirty"></span><button class="pub" data-a="publish">Save changes</button><button data-a="backup">Download backup</button><button data-a="logout">Logout</button></div>
+<div id="app"></div>
+<div class="bar"><a class="btn sun" id="waBar" href="#" target="_blank" rel="noopener">WhatsApp me</a><a class="btn line" id="callBar" href="#">Call</a></div>
+<div id="modal" hidden><div id="mbox"></div></div>
+<div id="toast" hidden></div>
+
+<script>
+/* ===== DEFAULT CONTENT (you can edit everything from the site after owner login) ===== */
+const DEF={brand:"CodeWithAviral",headline:"Your business, online in days.",lead:"Fast, mobile-friendly websites for shops, cafes, salons and online brands. Orders and bookings straight to your WhatsApp.",whatsapp:"919999999999",phone:"+919999999999",footer:"CodeWithAviral. Websites for small businesses.",pinHash:"",
+t:{who:"Who I build for",whoSub:"If customers look you up on their phone, you need a clean website.",off:"Local shops and services",on:"Online sellers and creators",feat:"What you get",plans:"Prices",plansSub:"One-time price. No monthly fees from me. Free hosting on GitHub.",how:"How it works",work:"My work",workSub:"Real sites, live right now.",contact:"Start your website",contactSub:"This sends your details to me on WhatsApp. I reply the same day."},
+offline:["Cafes","Salons","Gyms","Coaching classes","Clinics","Boutiques","Gaming cafes","Repair shops"],
+online:["Small brands","Instagram sellers","Creators","Freelancers"],
+features:[{t:"Looks great on phones",d:"Most customers visit from Instagram or Google on a phone. Your site is built for that first."},{t:"WhatsApp orders and bookings",d:"Customers tap a button and the order or booking lands in your WhatsApp with details filled in."},{t:"Easy to edit",d:"Change prices, photos and timings yourself. No coding needed on the editable plans."},{t:"Free hosting, your own link",d:"Hosted on GitHub Pages with no monthly bill. A custom .com is optional."}],
+plans:[{name:"Starter",price:"₹1,999",note:"One-page site",best:false,items:["Home, services, contact","WhatsApp button","Mobile-friendly design","Live in 2 to 3 days"]},{name:"Business",price:"₹4,999",note:"Up to 5 pages",best:true,items:["Everything in Starter","Gallery, menu or price list","Booking or order form","Owner login to edit content","Instagram link and QR code"]},{name:"Online Store",price:"₹9,999",note:"Sell products",best:false,items:["Everything in Business","Product catalog with photos","Payment links (UPI and cards)","Add and remove products yourself","1 month of support"]}],
+steps:[{t:"Tell me about your business",d:"Send a WhatsApp message or fill the form below. Share your logo, photos and prices."},{t:"See your demo",d:"I send a working preview, usually within 48 hours. You ask for changes."},{t:"Pay and go live",d:"Pay half to start and half when you’re happy. Your site goes live and I teach you to edit it."}],
+work:[{name:"Game Vault Gaming Cafe",desc:"Gaming cafe site with slot booking on WhatsApp.",url:"https://codewithaviral7.github.io/Gamevault-/",img:""},{name:"Your business",desc:"Your website could be next.",url:"",img:""}]};
+const NEW={str:"New item",feat:{t:"New feature",d:"Describe it here."},step:{t:"New step",d:"Describe this step."},plan:{name:"New plan",price:"₹0",note:"Short note",best:false,items:["First feature"]},work:{name:"New project",desc:"Describe it here.",url:"",img:""}};
+
+const $=id=>document.getElementById(id),clone=o=>JSON.parse(JSON.stringify(o));
+let D=clone(DEF),admin=false,imgs={},pendD="",pendU="";
+const get=p=>p.split(".").reduce((o,k)=>o[k],D);
+const set=(p,v)=>{const k=p.split("."),l=k.pop();k.reduce((o,j)=>o[j],D)[l]=v};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const a=p=>'data-p="'+p+'">'+esc(get(p));
+const x=p=>'<button class="x" type="button" data-a="del" data-p="'+p+'" aria-label="Remove">×</button>';
+const add=(p,k,l)=>'<button class="addb" type="button" data-a="add" data-p="'+p+'" data-k="'+k+'">+ Add '+l+'</button>';
+const wa=t=>"https://wa.me/"+D.whatsapp+"?text="+encodeURIComponent(t);
+const mem={},ST={get:k=>{try{return localStorage.getItem(k)}catch(e){return mem[k]||null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){mem[k]=v}},del:k=>{try{localStorage.removeItem(k)}catch(e){delete mem[k]}}};
+let dirty=false;const mark=()=>{const d=$("dirty");if(d)d.textContent=dirty?"● Unsaved changes":"✓ All saved"};
+const draft=()=>{ST.set("draft",JSON.stringify(D));dirty=true;mark()};
+const toast=m=>{const t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,4500)};
+const modal=h=>{$("mbox").innerHTML=h;$("modal").hidden=false;const i=$("mbox").querySelector("input");if(i)i.focus()};
+const closeM=()=>{$("modal").hidden=true};
+const chips=p=>get(p).map((s,i)=>`<span><span ${a(p+"."+i)}</span>${x(p+"."+i)}</span>`).join("");
+
+function render(){
+const feats=D.features.map((f,i)=>`<div><h3 ${a("features."+i+".t")}</h3><p ${a("features."+i+".d")}</p>${x("features."+i)}</div>`).join("");
+const steps=D.steps.map((f,i)=>`<div><h3 ${a("steps."+i+".t")}</h3><p ${a("steps."+i+".d")}</p>${x("steps."+i)}</div>`).join("");
+const plans=D.plans.map((p,i)=>`<div class="plan${p.best?" best":""}"><h3 ${a("plans."+i+".name")}</h3><div class="price"><span ${a("plans."+i+".price")}</span> <small ${a("plans."+i+".note")}</small></div><ul>${p.items.map((s,j)=>`<li><span ${a("plans."+i+".items."+j)}</span>${x("plans."+i+".items."+j)}</li>`).join("")}</ul>${add("plans."+i+".items","str","feature")}<a class="btn" target="_blank" rel="noopener" href="${wa("Hi "+D.brand+", I want the "+p.name+" website package ("+p.price+").")}">Choose ${esc(p.name)}</a><div class="ctl"><button class="x2" type="button" data-a="best" data-p="plans.${i}">Highlight on/off</button>${x("plans."+i)}</div></div>`).join("");
+const work=D.work.map((k,i)=>{const src=imgs[(k.img||"").split("/").pop()]||k.img;return `<div class="card${k.url?"":" empty"}"><div class="shot">${src?`<img src="${esc(src)}" alt="${esc(k.name)}">`:esc(k.name)}</div><div class="info"><h3 ${a("work."+i+".name")}</h3><p ${a("work."+i+".desc")}</p>${k.url?`<a class="btn" href="${esc(k.url)}" target="_blank" rel="noopener">Visit site</a>`:""}<div class="ctl"><label class="x2">Change photo<input type="file" accept="image/*" hidden data-a="photo" data-p="work.${i}"></label><button class="x2" type="button" data-a="url" data-p="work.${i}">Edit link</button>${x("work."+i)}</div></div></div>`}).join("");
+$("app").innerHTML=`
+<header class="hero"><div class="wrap">
+<div class="brand"><i></i><span ${a("brand")}</span></div>
+<h1 ${a("headline")}</h1>
+<p class="lead" ${a("lead")}</p>
+<div class="btns"><a class="btn sun" target="_blank" rel="noopener" href="${wa("Hi "+D.brand+", I want a free demo page for my business.")}">Get a free demo page</a><a class="btn line" href="#plans">See prices</a></div>
+<div class="browser" aria-hidden="true"><div class="top"><b></b><b></b><b></b><span>yourbusiness.com</span></div><div class="bd"><div class="sk big"></div><div class="sk w8"></div><div class="sk w6"></div><div class="sk b2"></div><div class="blocks"><div></div><div></div><div></div></div></div></div>
+</div></header>
+<main class="wrap">
+<section><h2 ${a("t.who")}</h2><p class="sub" ${a("t.whoSub")}</p>
+<div class="group"><h3 ${a("t.off")}</h3><div class="chips">${chips("offline")}${add("offline","str","item")}</div></div>
+<div class="group"><h3 ${a("t.on")}</h3><div class="chips">${chips("online")}${add("online","str","item")}</div></div></section>
+<section><h2 ${a("t.feat")}</h2><div class="feat">${feats}</div>${add("features","feat","feature")}</section>
+<section id="plans"><h2 ${a("t.plans")}</h2><p class="sub" ${a("t.plansSub")}</p><div class="plans">${plans}</div>${add("plans","plan","plan")}</section>
+<section><h2 ${a("t.how")}</h2><div class="steps">${steps}</div>${add("steps","step","step")}</section>
+<section><h2 ${a("t.work")}</h2><p class="sub" ${a("t.workSub")}</p><div class="work">${work}</div>${add("work","work","project")}</section>
+<section id="contact"><h2 ${a("t.contact")}</h2><p class="sub" ${a("t.contactSub")}</p>
+<div class="cf" id="form" data-f="form"><label>Your name<input id="fName" required autocomplete="name"></label>
+<label>Business type<select id="fType"><option>Cafe or restaurant</option><option>Salon or spa</option><option>Gym or coaching</option><option>Shop or store</option><option>Clinic or services</option><option>Online brand or creator</option><option>Something else</option></select></label>
+<label>Package<select id="fPlan">${D.plans.map(p=>`<option>${esc(p.name)} (${esc(p.price)})</option>`).join("")}</select></label>
+<label>What do you need?<textarea id="fMsg" placeholder="Example: I want customers to book slots and see my menu."></textarea></label>
+<button class="btn sun" type="button" data-a="go">Send on WhatsApp</button><p class="hint" id="hint" aria-live="polite"></p></div></section>
+<footer>© ${new Date().getFullYear()} <span ${a("footer")}</span> <a href="#" data-a="login">Owner login</a></footer>
+</main>`;
+document.title=D.brand+" | Websites for small businesses";
+$("waBar").href=wa("Hi "+D.brand+", I’m interested in a website.");
+$("callBar").href="tel:"+D.phone;
+document.body.classList.toggle("adm",admin);mark();
+if(admin)document.querySelectorAll("#app [data-p]").forEach(el=>el.contentEditable="true");
+}
+
+/* ---- editing events ---- */
+document.addEventListener("input",e=>{const t=e.target;if(admin&&t.isContentEditable&&t.dataset.p){set(t.dataset.p,t.textContent);draft()}});
+document.addEventListener("keydown",e=>{if(e.key!=="Enter")return;if(e.target.isContentEditable){e.preventDefault();e.target.blur()}else if(e.target.tagName==="INPUT"){const f=e.target.closest("[data-f]");if(f){e.preventDefault();submitForm(f.dataset.f)}}});
+document.addEventListener("paste",e=>{if(e.target.isContentEditable){e.preventDefault();document.execCommand("insertText",false,(e.clipboardData.getData("text/plain")||"").replace(/\s+/g," "))}});
+document.addEventListener("change",e=>{const t=e.target;if(t.dataset.a!=="photo"||!t.files[0])return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);const n="work-"+Date.now()+".jpg";imgs[n]=c.toDataURL("image/jpeg",.82);set(t.dataset.p+".img","images/"+n);draft();render()};im.src=r.result};r.readAsDataURL(t.files[0])});
+
+document.addEventListener("click",e=>{
+if(e.target===$("modal")){closeM();return}
+const b=e.target.closest("[data-a]");if(!b)return;const A=b.dataset.a,P=b.dataset.p;
+if(A==="login"){e.preventDefault();if(admin)return;pinModal()}
+else if(A==="del"){pendD=P;modal('<h3>Remove this?</h3><button class="btn sun" type="button" data-a="delyes">Yes, remove</button><button class="btn line" type="button" data-a="close">Cancel</button>')}
+else if(A==="delyes"){const k=pendD.split("."),i=+k.pop();get(k.join(".")).splice(i,1);draft();closeM();render()}
+else if(A==="add"){get(P).push(clone(NEW[b.dataset.k]));draft();render()}
+else if(A==="best"){set(P+".best",!get(P+".best"));draft();render()}
+else if(A==="url"){pendU=P;modal('<h3>Project link</h3><div class="fm" data-f="urlF"><label>Link (starts with https://). Leave empty to hide the button.<input id="uIn" value="'+esc(get(P+".url")||"")+'"></label><button class="btn sun" type="button" data-a="go">Save link</button><button class="btn line" type="button" data-a="close">Cancel</button></div>')}
+else if(A==="go")submitForm(b.closest("[data-f]").dataset.f);
+else if(A==="pin")pinChangeModal();
+else if(A==="settings")settingsModal();
+else if(A==="backup"){const u=URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:"application/json"})),l=document.createElement("a");l.href=u;l.download="content.json";document.body.appendChild(l);l.click();l.remove();toast("Backup downloaded as content.json. You can upload it to your GitHub repo by hand.")}
+else if(A==="publish")publish();
+else if(A==="logout"){admin=false;render();toast("Logged out.")}
+else if(A==="close")closeM();
+});
+
+/* ---- PIN ---- */
+function sha(s){s="cwa:"+s;let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(h2>>>0).toString(16).padStart(8,"0")+(h1>>>0).toString(16).padStart(8,"0")}
+function pinModal(){modal('<h3>Owner login</h3><div class="fm" id="pinF" data-f="pinF"><label>4-digit PIN<input id="pin" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off" required></label><button class="btn sun" type="button" data-a="go">Log in</button><p class="hint" id="pinH"></p><button class="btn line" type="button" data-a="close">Cancel</button></div>')}
+function pinChangeModal(){modal('<h3>Change PIN</h3><div class="fm" id="pinN" data-f="pinN"><label>New 4-digit PIN<input id="np1" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" required></label><label>Repeat PIN<input id="np2" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" required></label><button class="btn sun" type="button" data-a="go">Save PIN</button><p class="hint" id="npH">Publish afterwards so the new PIN works everywhere.</p><button class="btn line" type="button" data-a="close">Cancel</button></div>')}
+function settingsModal(){const g=JSON.parse(ST.get("gh")||"{}");modal('<h3>Settings</h3><div class="fm" id="setF" data-f="setF"><label>WhatsApp number (country code, no +)<input id="sWa" value="'+esc(D.whatsapp)+'" inputmode="numeric"></label><label>Phone number<input id="sPh" value="'+esc(D.phone)+'"></label><p class="hint">To publish edits to everyone, connect your GitHub repo. These details stay on this device only.</p><label>GitHub username<input id="sOw" value="'+esc(g.owner||"")+'"></label><label>Repository name<input id="sRe" value="'+esc(g.repo||"")+'"></label><label>Branch<input id="sBr" value="'+esc(g.branch||"main")+'"></label><label>Access token<input id="sTk" type="password" value="'+esc(g.token||"")+'" autocomplete="off"></label><button class="btn sun" type="button" data-a="go">Save settings</button><button class="btn line" type="button" data-a="close">Cancel</button></div>')}
+
+async function submitForm(id){
+if(id==="form"){const n=$("fName").value.trim();if(!n){$("hint").textContent="Enter your name first.";return}window.open(wa("Hi "+D.brand+", I’m "+n+". Business: "+$("fType").value+". Package: "+$("fPlan").value+". "+$("fMsg").value.trim()),"_blank");$("hint").textContent="Opening WhatsApp…"}
+else if(id==="pinF"){const L=JSON.parse(ST.get("lock")||'{"n":0,"u":0}');if(Date.now()<L.u){$("pinH").textContent="Too many tries. Wait a few minutes.";return}
+const h=await sha($("pin").value),ok=h===(D.pinHash||await sha("1234"));
+if(!ok){L.n++;if(L.n>=5){L.u=Date.now()+300000;L.n=0}ST.set("lock",JSON.stringify(L));$("pinH").textContent="Wrong PIN.";$("pin").value="";return}
+ST.del("lock");admin=true;try{const dr=ST.get("draft");if(dr)D=Object.assign(clone(DEF),JSON.parse(dr))}catch(x){}
+dirty=false;closeM();render();toast(D.pinHash?"Edit mode on. Tap text to change it.":"Edit mode on. Default PIN is 1234, so tap Change PIN now.")}
+else if(id==="pinN"){const p=$("np1").value;if(p!==$("np2").value){$("npH").textContent="PINs don’t match.";return}D.pinHash=await sha(p);draft();closeM();toast("PIN changed. Tap Publish to save it everywhere.")}
+else if(id==="setF"){D.whatsapp=$("sWa").value.replace(/\D/g,"");D.phone=$("sPh").value.trim();ST.set("gh",JSON.stringify({owner:$("sOw").value.trim(),repo:$("sRe").value.trim(),branch:$("sBr").value.trim()||"main",token:$("sTk").value.trim()}));draft();closeM();render();toast("Settings saved.")}
+else if(id==="urlF"){set(pendU+".url",$("uIn").value.trim());draft();closeM();render()}
+}
+
+/* ---- publish to GitHub (commits content.json and photos to your repo) ---- */
+async function ghPut(path,b64,msg){const g=JSON.parse(ST.get("gh")||"{}");if(!g.token||!g.owner||!g.repo)throw new Error("Open Settings and add your GitHub details first.");
+const u="https://api.github.com/repos/"+g.owner+"/"+g.repo+"/contents/"+path,h={Authorization:"Bearer "+g.token,Accept:"application/vnd.github+json"},br=g.branch||"main";
+let sha;const r=await fetch(u+"?ref="+br,{headers:h});if(r.ok)sha=(await r.json()).sha;else if(r.status!==404)throw new Error("GitHub error "+r.status+". Check username, repo and token.");
+const p=await fetch(u,{method:"PUT",headers:h,body:JSON.stringify({message:msg,content:b64,branch:br,sha})});if(!p.ok)throw new Error("Publish failed ("+p.status+"). The token needs Contents: Read and write.")}
+async function publish(){const g=JSON.parse(ST.get("gh")||"{}");if(!g.token||!g.owner||!g.repo){ST.set("draft",JSON.stringify(D));settingsModal();toast("Saved on this device only. Connect GitHub below so everyone can see your changes.");return}
+try{toast("Saving…");for(const n in imgs)await ghPut("images/"+n,imgs[n].split(",")[1],"Add photo "+n);
+await ghPut("content.json",btoa(unescape(encodeURIComponent(JSON.stringify(D,null,1)))),"Update site content");imgs={};ST.del("draft");dirty=false;mark();toast("Saved! Your live site updates in about a minute.")}catch(err){toast(err.message)}}
+
+addEventListener("beforeunload",e=>{if(admin&&dirty){e.preventDefault();e.returnValue=""}});
+addEventListener("unhandledrejection",e=>toast("Error: "+((e.reason&&e.reason.message)||e.reason)));addEventListener("error",e=>toast("Error: "+e.message));
+(async()=>{try{const r=await fetch("content.json?"+Date.now());if(r.ok)D=Object.assign(clone(DEF),await r.json())}catch(e){}render()})();
+</script>
+</body>
+</html>
